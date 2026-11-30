@@ -1,0 +1,4 @@
+/.venv-win/
+.ipynb_checkpoints/
+new/
+__pycache__/
